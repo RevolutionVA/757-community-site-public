@@ -42,8 +42,14 @@ jobs:
       # Run validation
       - name: Run JSON validation
         run: yarn validate
+      # Renovate PRs get a build check only: preview environments are capped,
+      # and dependency bumps filled every slot.
+      - name: Build (Renovate, no preview deploy)
+        if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'renovate/')
+        run: yarn build
       - name: Build And Deploy
         id: builddeploy
+        if: ${{ !(github.event_name == 'pull_request' && startsWith(github.head_ref, 'renovate/')) }}
         uses: Azure/static-web-apps-deploy@v1
         with:
           azure_static_web_apps_api_token: ${{ secrets.AZURE_STATIC_WEB_APPS_API_TOKEN_ASHY_FIELD_00E5F470F }}
