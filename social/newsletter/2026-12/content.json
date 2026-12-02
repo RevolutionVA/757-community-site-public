@@ -1,0 +1,125 @@
+{
+  "issue": "2026-12",
+  "broadcastName": "757tech Monthly - December 2026",
+  "subject": "757tech Monthly: DevFest 2027 tickets, the Holiday Party, and AI From the Ground Up",
+  "preheader": "DevFest Early Bird tickets are $35 through December 31st, and the 757tech Holiday Party is tonight in Virginia Beach.",
+  "disclaimer": "You're receiving this newsletter because you registered for or attended a RevolutionVA event. If you'd like to [unsubscribe]({{ visitor.unsubscribe_url }}), we understand.",
+  "greeting": [
+    "Happy Friday! Tickets for Hampton Roads DevFest 2027 are on sale, and Early Bird pricing ends December 31st. If you plan to be there in April, buy this month and save $15.",
+    "December is quieter on the calendar, but there is still a lot going on, starting with our Holiday Party tonight."
+  ],
+  "happening": {
+    "heading": "What's Happening This Month",
+    "items": [
+      {
+        "title": "757tech Holiday Party",
+        "lead": "Close out the year with the community. We'll have food and drinks, and nobody is giving a talk. Bring a beverage or dessert to share.",
+        "when": "December 4th, 2026, 6–9 pm at a private home in Virginia Beach",
+        "url": "https://www.meetup.com/757dev/events/317519454/",
+        "ctaLabel": "RSVP on Meetup",
+        "body": [
+          "Michael Buckbee and I are hosting at his home. The address goes out by Meetup message, so RSVP to get it."
+        ]
+      },
+      {
+        "title": "Hampton Roads DevFest 2027: Tickets Are Live",
+        "lead": "Hampton Roads DevFest is back on April 23rd, 2027, with a full day of talks from local speakers at the Zeiders American Dream Theater. Early Bird tickets are <strong>$35 through December 31st</strong>. On January 1st, the price goes to $50.",
+        "image": "https://757tech.org/images/newsletter/2026-12/devfest.jpg",
+        "imageAlt": "Hampton Roads DevFest logo over a room of attendees at a past DevFest",
+        "imageLink": "https://hrdevfest.org/",
+        "when": "April 23rd, 2027, 8 am–5 pm at Zeiders American Dream Theater, Virginia Beach",
+        "price": "Early Bird $35 through December 31st, then $50. VIP $100.",
+        "url": "https://events.humanitix.com/hampton-roads-devfest-2027/tickets",
+        "ctaLabel": "Get Early Bird tickets",
+        "body": [
+          "Every ticket includes lunch, two concession tickets, and the post-event reception presented by Stigian Consulting. VIP adds reserved seating, a VIP badge, five concession tickets, and a thank-you gift.",
+          "Bringing your team? Starting January 1st, groups of 5 or more get 25% off General Admission. Full refunds are available through March 24th, 2027. Details are at [hrdevfest.org](https://hrdevfest.org/)."
+        ]
+      },
+      {
+        "title": "AI From the Ground Up (Online)",
+        "lead": "AI Collective Hampton Roads is running a free, three-part online series for people who are new to AI tools. Andrew Stafford leads each one-hour session. Talk 1 covers how large language models work, why they hallucinate, and how to write better prompts.",
+        "when": "December 8th, December 29th, and January 12th, 2–3 pm, online",
+        "price": "Free",
+        "url": "https://www.meetup.com/aicollectivehr/events/317591470/",
+        "ctaLabel": "RSVP for Talk 1",
+        "body": [
+          "Bring one real task you want help with to Talk 1, and Andrew will rewrite the prompts live. [Talk 2](https://www.meetup.com/aicollectivehr/events/317670593/) goes through ChatGPT's browser tools, like memory, projects, and document upload. [Talk 3](https://www.meetup.com/aicollectivehr/events/317670693/) compares the desktop apps with the browser and covers computer use and browser agents."
+        ]
+      },
+      {
+        "title": "Git Versioning Workshop (Online)",
+        "lead": "The Virginia Python Users Group is running an online workshop on version control with Git. It's a good refresher if you have ever pushed the wrong folder to a public repo.",
+        "when": "December 7th, 2026, 7 pm, online",
+        "url": "https://www.meetup.com/virginia-python/events/317575295/",
+        "ctaLabel": "RSVP on Meetup"
+      },
+      {
+        "title": "WSDG December Social",
+        "lead": "The Williamsburg Software Developers Group closes out 2026 with a social night at Center Street Grill in New Town, which reopened under new management. Technical talks return January 13th with Jon Meek on Bluetooth LE.",
+        "when": "December 9th, 2026, 6–8 pm at Center Street Grill, Williamsburg",
+        "url": "https://www.meetup.com/the-williamsburg-software-developers-group/events/317499546/",
+        "ctaLabel": "RSVP on Meetup"
+      }
+    ]
+  },
+  "missed": {
+    "heading": "What You Missed",
+    "items": [
+      {
+        "title": "Pop-up Meetup #2",
+        "body": [
+          "On October 22nd, Mike Rollins came to The Hive to talk about agent-involved incidents. His team's philosophy starts with Asimov and gets practical fast: treat agents as \"the smartest amoral toddlers ever running around with knives,\" and build invisible fencing around them."
+        ],
+        "photo": "https://757tech.org/images/recap/2026-10-22-popup-mike-rollins.jpg",
+        "photoAlt": "Mike Rollins speaks from the podium at The Hive in front of a slide titled Our agent philosophy",
+        "bodyAfterPhoto": [
+          "He also covered why these incidents are harder to work than a normal outage. They play out over very long time horizons, they tend to cascade, and there is a huge amount of data to dig through. Root-causing one often takes agents and visual tools of its own.",
+          "Thanks to Mike, and to The Hive for hosting us again."
+        ]
+      }
+    ]
+  },
+  "regulars": {
+    "heading": "Just Show Up",
+    "lead": "New to 757tech? These happen on a regular rhythm, and you don't need an invitation. Pick one and walk in. The [weekly calendar](https://757tech.org/this-week/) has every date.",
+    "items": [
+      {
+        "title": "Peninsula Builders Study Group",
+        "url": "https://www.meetup.com/757dev/",
+        "when": "every other Tuesday, 6 pm",
+        "note": "757 Developers and AI Collective Hampton Roads"
+      },
+      {
+        "title": "Late Night Builders",
+        "url": "https://www.meetup.com/757dev/",
+        "when": "first Thursday of the month, 9 pm",
+        "note": "757 Developers"
+      },
+      {
+        "title": "Norfolk Cybersecurity Networking & Happy Hour",
+        "url": "https://www.meetup.com/issa-hampton-roads/",
+        "when": "third Tuesday of the month, 6 pm",
+        "note": "ISSA Hampton Roads"
+      },
+      {
+        "title": "Cybersecurity Social",
+        "url": "https://www.meetup.com/issa-hampton-roads/",
+        "when": "monthly on a Wednesday, 6 pm",
+        "note": "ISSA Hampton Roads"
+      }
+    ]
+  },
+  "stayInTouch": {
+    "heading": "Stay in Touch",
+    "lead": "757tech is everywhere you are! Connect with us:",
+    "items": [
+      { "key": "slack", "label": "Slack", "note": "where the 757 tech community actually talks day-to-day" },
+      { "key": "discord", "label": "Discord", "note": "same crowd, different room" },
+      { "key": "linkedin", "label": "LinkedIn", "note": "event announcements and community news" },
+      { "key": "social", "label": "Bluesky · X · Instagram · Threads", "note": "" },
+      { "key": "site", "label": "757tech.org", "note": "the full calendar, always current" }
+    ]
+  },
+  "signoff": "See ya next month!"
+}
