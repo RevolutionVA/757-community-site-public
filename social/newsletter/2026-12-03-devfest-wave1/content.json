@@ -1,0 +1,46 @@
+{
+  "issue": "2026-12-03-devfest-wave1",
+  "masthead": "Hampton Roads DevFest",
+  "broadcastName": "DevFest 2027 - Wave 1 - 2026 registrants",
+  "audience": {
+    "segmentId": 42494
+  },
+  "subject": "You're first: DevFest 2027 tickets are on sale",
+  "preheader": "Hampton Roads DevFest is April 23rd, 2027. Early Bird tickets are $35 through December 31st, and VIP is available too.",
+  "disclaimer": "You're receiving this email because you registered for Hampton Roads DevFest 2026. If you'd like to [unsubscribe]({{ visitor.unsubscribe_url }}), we understand.",
+  "greeting": [
+    "Hi,",
+    "You were with us at DevFest in February, so you get to hear this before anyone else: Hampton Roads DevFest 2027 tickets are on sale.",
+    "We're back on Friday, April 23rd, 2027, at the Zeiders American Dream Theater in Virginia Beach. Early Bird tickets are $35 through December 31st. If you want reserved seating and a thank-you gift, VIP tickets are $100."
+  ],
+  "happening": {
+    "heading": "DevFest 2027",
+    "items": [
+      {
+        "title": "Hampton Roads DevFest 2027",
+        "lead": "A full day of talks from local speakers at the Zeiders American Dream Theater, run by RevolutionVA, the nonprofit behind 757tech. Early Bird tickets are <strong>$35 through December 31st</strong>. On January 1st, General Admission goes to $50.",
+        "image": "https://757tech.org/images/newsletter/2026-12/devfest.jpg",
+        "imageAlt": "Hampton Roads DevFest logo over a room of attendees at a past DevFest",
+        "imageLink": "https://hrdevfest.org/",
+        "when": "April 23rd, 2027, 8 am–5 pm at Zeiders American Dream Theater, Virginia Beach",
+        "price": "Early Bird $35 through December 31st, then $50. VIP $100.",
+        "url": "https://events.humanitix.com/hampton-roads-devfest-2027/tickets",
+        "ctaLabel": "Get your ticket",
+        "body": [
+          "Every ticket includes lunch, two concession tickets, and the post-event reception presented by Stigian Consulting. VIP adds reserved seating, a VIP badge, five concession tickets, and a thank-you gift.",
+          "Bringing your team? Starting January 1st, groups of 5 or more get 25% off General Admission. Full refunds are available through March 24th, 2027. Details are at [hrdevfest.org](https://hrdevfest.org/)."
+        ]
+      },
+      {
+        "title": "Sponsor DevFest 2027",
+        "lead": "If your company hires developers or sells to them, a DevFest sponsorship puts you in front of the people who show up. Community sponsorships are $500 and include a team ticket.",
+        "url": "https://hrdevfest.org/sponsor",
+        "ctaLabel": "See sponsor packages",
+        "body": [
+          "Questions? Email [team@revolutionva.org](mailto:team@revolutionva.org)."
+        ]
+      }
+    ]
+  },
+  "signoff": "See you in April!"
+}
