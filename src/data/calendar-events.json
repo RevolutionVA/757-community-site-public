@@ -8,7 +8,7 @@
     "group": "757 Python Users Group",
     "featuredEvent": false,
     "createdDate": "2026-11-25T06:10:19.515Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   },
   {
     "title": "🧜‍♀️ AICHR | AI From the Ground Up, Talk 1: LLM Foundations (Online)",
@@ -19,7 +19,7 @@
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-11-26T12:08:53.927Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -30,7 +30,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-11-19T00:16:06.138Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z",
+    "updatedDate": "2026-12-05T18:07:21.989Z",
     "previousVersion": {
       "title": "Peninsula Builders Study Group",
       "date": "2027-01-18T18:30:00.000Z"
@@ -45,7 +45,7 @@
     "group": "Hampton Roads Cyber Security for Control Systems",
     "featuredEvent": false,
     "createdDate": "2026-12-03T18:09:14.958Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   },
   {
     "title": "WSDG December Social Event",
@@ -56,7 +56,7 @@
     "group": "The Williamsburg Software Developers Group",
     "featuredEvent": false,
     "createdDate": "2026-11-19T18:07:35.426Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   },
   {
     "title": "Cybersecurity - Chesapeake Weekend Afternoon Networking (WAN)",
@@ -67,7 +67,7 @@
     "group": "Information Systems Security Association ISSA Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-10-04T19:02:05.743Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   },
   {
     "title": "Norfolk Cybersecurity Networking & Happy Hour",
@@ -78,7 +78,7 @@
     "group": "Information Systems Security Association ISSA Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-11-26T00:16:19.092Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z",
+    "updatedDate": "2026-12-05T18:07:21.989Z",
     "previousVersion": {
       "title": "Norfolk Cybersecurity Networking & Happy Hour",
       "date": "2027-01-25T18:30:00.000Z"
@@ -93,7 +93,7 @@
     "group": "Hampton Roads Cyber Security for Control Systems",
     "featuredEvent": false,
     "createdDate": "2026-12-05T00:16:15.463Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   },
   {
     "title": "Cybersecurity Social/Happy Hour meetup for networking, meeting new people",
@@ -104,7 +104,7 @@
     "group": "Information Systems Security Association ISSA Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-11-27T00:16:31.626Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -115,7 +115,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-11-28T00:15:52.057Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -126,18 +126,22 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-12-03T00:21:46.005Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   },
   {
-    "title": "AI From the Ground Up, Talk 2: The ChatGPT Web UI (Online)",
+    "title": "AI From the Inside Out, Talk 2: Tokens (Online)",
     "link": "https://www.meetup.com/aicollectivehr/events/317670593/",
     "date": "2026-12-29T19:00:00.000Z",
-    "description": "You open ChatGPT, ask a question, and get an answer. This session walks through the browser tools worth using before you settle for the first reply.\nJoin Andrew Stafford and The AI Collective Hampton Roads for Talk 2 of AI From the Ground Up on Tuesday, December 29, 2026, from 2:00 to 3:00 PM Eastern.\nWe'll work through:\n• Custom instructions and memory, with examples of what belongs in each.\n• Uploading a document and asking questions about the contents.\n• Web search and checking whether a source supports the answer.\n• Organizing related chats and files in a project.\n• Document editing. We'll edit one paragraph in ChatGPT and check that the rest of the draft stays the same.\n• Images and chat organization.\nBring a laptop, a ChatGPT account, and a sample document with private details removed. Everything in this session happens in a browser.\nThere's time for questions after the practical examples. The session is free. Available features and usage limits depend on your account, and we'll check those before the live demonstration.\nRegister on this event page to get the online joining details.\nOrganizers and partners\nThe AI Collective Hampton Roads: https://linktr.ee/aicollectivehr\nPlatinum partners\nTechArk: https://gotechark.com/\nRegent University: https://www.regent.edu/\nECPI University: https://www.ecpi.edu/\nHampton Roads Chamber Foundation: https://hrchamber.com/\nRetail Alliance: https://retailalliance.com/\nRetail Alliance Foundation: https://retailalliance.com/about-us/foundation/programs/\nThe HIVE + City of Virginia Beach: https://yesvirginiabeach.com/the-hive\nBronze partners\nAssembly: https://www.assemblynfk.com/\n757 Collab: https://757collab.org/\nOur parent organization: The AI Collective, https://www.aicollective.com/\nAll attendees and organizers at events affiliated with The AI Collective agree to our privacy policy and are subject to our code of conduct. By registering, you also agree to The AI Collective Hampton Roads chapter photo and video policy.\nPrivacy policy: https://www.aicollective.com/files/Data%20Privacy%20and%20Use%20Policy%20%7E%20The%20AI%20Collective.pdf\nCode of conduct: https://www.aicollective.com/files/Code%20of%20Conduct%20%7E%20The%20AI%20Collective.pdf\nPhoto and video policy: https://sites.google.com/view/aicollectivehr/policies/photo-video",
+    "description": "Type \"strawberry\" into a tokenizer. What comes back is a sequence of pieces the model uses to process the word. In this session, we'll look at those pieces and see why a space or a run of digits matters.\nJoin Andrew Stafford and The AI Collective Hampton Roads for Tokens, the second session in our series on how language models work. At LLM Foundations, we saw how a model predicts the next token. This time, we’ll look at what that token is.\nWe'll work through:\n• What tokens are and how a tokenizer builds its vocabulary.\n• A side-by-side tokenizer comparison.\n• What happens when we ask a model to count letters in a word or multiply two long numbers.\n• How a model turns each token into a set of numbers called an embedding.\nWe meet online Tuesday, December 29, from 2:00 to 3:00 PM Eastern. The session is free. Bring a word or number you'd like to see split into tokens.\nRegister on this page for the Google Meet joining details.\nOrganizers and partners\nThe AI Collective Hampton Roads: https://linktr.ee/aicollectivehr\nPlatinum partners\nTechArk: https://gotechark.com/\nRegent University: https://www.regent.edu/\nECPI University: https://www.ecpi.edu/\nHampton Roads Chamber Foundation: https://hrchamber.com/\nRetail Alliance: https://retailalliance.com/\nRetail Alliance Foundation: https://retailalliance.com/about-us/foundation/programs/\nThe HIVE + City of Virginia Beach: https://yesvirginiabeach.com/the-hive\nBronze partners\nAssembly: https://www.assemblynfk.com/\n757 Collab: https://757collab.org/\nOur parent organization: The AI Collective, https://www.aicollective.com/\nAll attendees and organizers at events affiliated with The AI Collective agree to our privacy policy and are subject to our code of conduct. By registering, you also agree to The AI Collective Hampton Roads chapter photo and video policy.\nPrivacy policy: https://www.aicollective.com/files/Data%20Privacy%20and%20Use%20Policy%20%7E%20The%20AI%20Collective.pdf\nCode of conduct: https://www.aicollective.com/files/Code%20of%20Conduct%20%7E%20The%20AI%20Collective.pdf\nPhoto and video policy: https://sites.google.com/view/aicollectivehr/policies/photo-video",
     "source": "meetup",
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-12-02T12:12:02.568Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:06:46.755Z",
+    "previousVersion": {
+      "title": "AI From the Ground Up, Talk 2: The ChatGPT Web UI (Online)",
+      "date": "2026-12-29T19:00:00.000Z"
+    }
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -148,18 +152,22 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-09-02T00:26:15.751Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   },
   {
-    "title": "AI From the Ground Up, Talk 3: The Apps (Online)",
+    "title": "AI From the Inside Out, Talk 3: Attention and the Stack (Online)",
     "link": "https://www.meetup.com/aicollectivehr/events/317670693/",
     "date": "2027-01-12T19:00:00.000Z",
-    "description": "ChatGPT and Codex have apps as well as browser interfaces. This session shows where each fits, using live demonstrations of work on files and the web.\nJoin Andrew Stafford and The AI Collective Hampton Roads for Talk 3 of AI From the Ground Up on Tuesday, January 12, 2027, from 2:00 to 3:00 PM Eastern.\nWe'll cover:\n• Getting the ChatGPT and Codex apps ready on your devices.\n• Voice and screen context.\n• Computer use, with a demonstration using a folder of sample files.\n• Browser use. Watch an agent research a task, check pages, and return the results.\n• Approvals and permissions, including when to stop an agent.\n• Choosing a browser or an app for the job in front of you.\nBring a laptop you are allowed to install software on. If your work device blocks installation, you're welcome to watch the demonstrations and try the exercises later. Use sample files with private details removed.\nThe session is free. Some demonstrated features may require an eligible plan or supported device. You don't need to buy a subscription to attend and watch. We'll leave time for questions.\nRegister on this event page to get the online joining details.\nOrganizers and partners\nThe AI Collective Hampton Roads: https://linktr.ee/aicollectivehr\nPlatinum partners\nTechArk: https://gotechark.com/\nRegent University: https://www.regent.edu/\nECPI University: https://www.ecpi.edu/\nHampton Roads Chamber Foundation: https://hrchamber.com/\nRetail Alliance: https://retailalliance.com/\nRetail Alliance Foundation: https://retailalliance.com/about-us/foundation/programs/\nThe HIVE + City of Virginia Beach: https://yesvirginiabeach.com/the-hive\nBronze partners\nAssembly: https://www.assemblynfk.com/\n757 Collab: https://757collab.org/\nOur parent organization: The AI Collective, https://www.aicollective.com/\nAll attendees and organizers at events affiliated with The AI Collective agree to our privacy policy and are subject to our code of conduct. By registering, you also agree to The AI Collective Hampton Roads chapter photo and video policy.\nPrivacy policy: https://www.aicollective.com/files/Data%20Privacy%20and%20Use%20Policy%20%7E%20The%20AI%20Collective.pdf\nCode of conduct: https://www.aicollective.com/files/Code%20of%20Conduct%20%7E%20The%20AI%20Collective.pdf\nPhoto and video policy: https://sites.google.com/view/aicollectivehr/policies/photo-video",
+    "description": "In the sentence \"The trophy didn't fit in the case because it was too big,\" what does \"it\" refer to? We'll use that example to show how a transformer uses the words around a token to build context.\nJoin Andrew Stafford and The AI Collective Hampton Roads for Attention and the Stack, the third talk in our series on how language models work. In Tokens, we saw how the model receives text. Now we’ll follow those pieces through the transformer.\nWe'll trace a token through attention and the layers that follow. Along the way we'll explain queries, keys, and values, then run the same prompt at different sampling settings and compare what comes back.\nWe meet online Tuesday, January 12, from 2:00 to 3:00 PM Eastern. The session is free. Bring a sentence with an ambiguous \"it\" if you'd like to work through an example.\nRegister on this page for the Google Meet joining details.\nOrganizers and partners\nThe AI Collective Hampton Roads: https://linktr.ee/aicollectivehr\nPlatinum partners\nTechArk: https://gotechark.com/\nRegent University: https://www.regent.edu/\nECPI University: https://www.ecpi.edu/\nHampton Roads Chamber Foundation: https://hrchamber.com/\nRetail Alliance: https://retailalliance.com/\nRetail Alliance Foundation: https://retailalliance.com/about-us/foundation/programs/\nThe HIVE + City of Virginia Beach: https://yesvirginiabeach.com/the-hive\nBronze partners\nAssembly: https://www.assemblynfk.com/\n757 Collab: https://757collab.org/\nOur parent organization: The AI Collective, https://www.aicollective.com/\nAll attendees and organizers at events affiliated with The AI Collective agree to our privacy policy and are subject to our code of conduct. By registering, you also agree to The AI Collective Hampton Roads chapter photo and video policy.\nPrivacy policy: https://www.aicollective.com/files/Data%20Privacy%20and%20Use%20Policy%20%7E%20The%20AI%20Collective.pdf\nCode of conduct: https://www.aicollective.com/files/Code%20of%20Conduct%20%7E%20The%20AI%20Collective.pdf\nPhoto and video policy: https://sites.google.com/view/aicollectivehr/policies/photo-video",
     "source": "meetup",
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-12-02T12:12:03.876Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:06:47.856Z",
+    "previousVersion": {
+      "title": "AI From the Ground Up, Talk 3: The Apps (Online)",
+      "date": "2027-01-12T19:00:00.000Z"
+    }
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -170,7 +178,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-09-04T06:16:03.291Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -181,7 +189,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-05-05T00:37:15.517Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -192,7 +200,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-10-02T06:17:07.225Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -203,7 +211,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-10-14T00:23:27.430Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -214,7 +222,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-05-05T00:37:15.725Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -225,7 +233,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-10-23T06:16:07.986Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -236,7 +244,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-11-11T06:10:07.721Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -247,7 +255,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-05-22T00:44:38.926Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -258,7 +266,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-11-25T06:10:29.042Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -269,7 +277,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-12-05T06:09:42.401Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -280,7 +288,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-06-19T00:57:09.734Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   },
   {
     "title": "Hampton Roads DevFest 2027",
@@ -304,7 +312,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-07-17T00:33:17.915Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -315,7 +323,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-08-21T06:10:41.746Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -326,7 +334,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-09-18T06:16:50.162Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -337,7 +345,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-10-16T06:16:36.260Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -348,6 +356,6 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-11-20T06:10:31.705Z",
-    "updatedDate": "2026-12-05T12:08:10.351Z"
+    "updatedDate": "2026-12-05T18:07:21.989Z"
   }
 ]
