@@ -1,16 +1,5 @@
 [
   {
-    "title": "(CS)²AI Online™: Challenges & Pathways for Early OT Cybersecurity Careers",
-    "link": "https://www.meetup.com/norfolk-cyber-security-for-control-systems/events/317687507/",
-    "date": "2026-12-09T18:00:00.000Z",
-    "description": "Almost every OT security talk ends with the same question from the audience: \"How do I actually get into this field?\"\n\nIt's a fair question. OT security needs people badly, yet getting that first role can feel impossible. Job postings for \"entry-level\" positions often ask for experience with ICS and control systems, industrial networking, IT security, and more. Each of those can take years to learn. If you're early in your career, it's hard to tell whether you're a fit at all. If you're coming from IT security, it's hard to know which of your skills carry over and which gaps actually matter.\n\nThis session takes that question on directly. **Vivek Ponnada** will explain:\n\n* How to read OT job descriptions: which requirements are typically must-haves, which are wish lists, and what hiring managers are usually screening for\n* Building a credible foundation: the ICS, networking, and process knowledge that makes the biggest difference, and practical ways to get hands-on experience without access to a plant\n* Moving over from IT security: how to present the skills you already have and fill the OT-specific gaps quickly\n* Standing out as a candidate: certifications, home labs, community involvement, and networking that actually lead to interviews\n\nWhether you're a student, a career changer, or an IT security professional curious about the industrial side, you'll leave with a clearer picture of where you fit and a practical plan for your next step.\n\nClick the link below to register for the event:\n***[https://events.zoom.us/ev/Ap2d3o-n9nDtG3Zloop5KxHObCztwFxMxbmOkceapkY-uWZWirtD~AgvmWtONtvO3cb_fDc8H_vnc8hhp7MwMPcvZxWYnlzo4SgJy1AJQ1mF6egd7ldf4niwOTrLUiApD2wlOa6imjniSRQ](https://events.zoom.us/ev/Ap2d3o-n9nDtG3Zloop5KxHObCztwFxMxbmOkceapkY-uWZWirtD~AgvmWtONtvO3cb_fDc8H_vnc8hhp7MwMPcvZxWYnlzo4SgJy1AJQ1mF6egd7ldf4niwOTrLUiApD2wlOa6imjniSRQ)***\n\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\nBecoming a paid member is quick and easy (and helps us keep offering free educational opportunities!).\n\nPlease join now! [https://www.cs2ai.org/plans-pricing](https://www.cs2ai.org/plans-pricing)\n\nAll past seminars and symposiums are available to paid [CS2AI.ORG](http://cs2ai.org/) members. Check out the Resources area of our website in the Members Portal [https://www.cs2ai.org/](https://www.cs2ai.org/)\n\nCertificates for Professional Development/Continuing Education Units (PDUs/CEUs) are available for all registered individuals who attend at least one hour of the event. [https://www.cs2ai.org/get-involved](https://www.cs2ai.org/get-involved)\n\n\\*Please note that (CS)²AI Online™ events are provided free of charge as educational career development content through the support of our paid members and the generous contributions of our corporate Strategic Alliance Partners.\n\nContact information used in registering for our directly supported seminars may be shared with sponsors funding those specific events. Unless noted on our Zoom Event registration page, all events are open for direct funding support.\n\n© Control System Cyber Security Association International 2026",
-    "source": "meetup",
-    "group": "Hampton Roads Cyber Security for Control Systems",
-    "featuredEvent": false,
-    "createdDate": "2026-12-03T18:09:14.958Z",
-    "updatedDate": "2026-12-09T12:10:53.810Z"
-  },
-  {
     "title": "WSDG December Social Event",
     "link": "https://www.meetup.com/the-williamsburg-software-developers-group/events/317499546/",
     "date": "2026-12-09T23:00:00.000Z",
@@ -19,7 +8,7 @@
     "group": "The Williamsburg Software Developers Group",
     "featuredEvent": false,
     "createdDate": "2026-11-19T18:07:35.426Z",
-    "updatedDate": "2026-12-09T12:10:53.810Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "Cybersecurity - Chesapeake Weekend Afternoon Networking (WAN)",
@@ -30,7 +19,7 @@
     "group": "Information Systems Security Association ISSA Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-10-04T19:02:05.743Z",
-    "updatedDate": "2026-12-09T12:10:53.810Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "🧜‍♀️ AICHR | AI From the Ground Up, Talk 1: LLM Foundations (Online)",
@@ -41,7 +30,7 @@
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-11-26T12:08:53.927Z",
-    "updatedDate": "2026-12-09T12:10:53.810Z",
+    "updatedDate": "2026-12-09T18:08:07.079Z",
     "previousVersion": {
       "title": "🧜‍♀️ AICHR | AI From the Ground Up, Talk 1: LLM Foundations (Online)",
       "date": "2026-12-08T19:00:00.000Z"
@@ -56,7 +45,7 @@
     "group": "Information Systems Security Association ISSA Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-11-26T00:16:19.092Z",
-    "updatedDate": "2026-12-09T12:10:53.810Z",
+    "updatedDate": "2026-12-09T18:08:07.079Z",
     "previousVersion": {
       "title": "Norfolk Cybersecurity Networking & Happy Hour",
       "date": "2027-01-25T18:30:00.000Z"
@@ -71,7 +60,7 @@
     "group": "Hampton Roads Cyber Security for Control Systems",
     "featuredEvent": false,
     "createdDate": "2026-12-05T00:16:15.463Z",
-    "updatedDate": "2026-12-09T12:10:53.810Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "Cybersecurity Social/Happy Hour meetup for networking, meeting new people",
@@ -82,7 +71,7 @@
     "group": "Information Systems Security Association ISSA Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-11-27T00:16:31.626Z",
-    "updatedDate": "2026-12-09T12:10:53.810Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -93,7 +82,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-11-28T00:15:52.057Z",
-    "updatedDate": "2026-12-09T12:10:53.810Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -104,7 +93,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-12-03T00:21:46.005Z",
-    "updatedDate": "2026-12-09T12:10:53.810Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "AI From the Inside Out, Talk 2: Tokens (Online)",
@@ -115,7 +104,7 @@
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-12-02T12:12:02.568Z",
-    "updatedDate": "2026-12-09T12:10:53.810Z",
+    "updatedDate": "2026-12-09T18:08:07.079Z",
     "previousVersion": {
       "title": "AI From the Ground Up, Talk 2: The ChatGPT Web UI (Online)",
       "date": "2026-12-29T19:00:00.000Z"
@@ -130,7 +119,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-09-02T00:26:15.751Z",
-    "updatedDate": "2026-12-09T12:10:53.810Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "AICHR | Weekly Volunteer Huddle (Online)",
@@ -141,7 +130,7 @@
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-12-09T00:15:34.072Z",
-    "updatedDate": "2026-12-09T12:10:53.810Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "AI From the Inside Out, Talk 3: Attention and the Stack (Online)",
@@ -152,7 +141,7 @@
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-12-02T12:12:03.876Z",
-    "updatedDate": "2026-12-09T12:10:53.810Z",
+    "updatedDate": "2026-12-09T18:08:07.079Z",
     "previousVersion": {
       "title": "AI From the Ground Up, Talk 3: The Apps (Online)",
       "date": "2027-01-12T19:00:00.000Z"
@@ -167,7 +156,7 @@
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-12-09T00:15:36.069Z",
-    "updatedDate": "2026-12-09T12:10:53.810Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -178,7 +167,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-09-04T06:16:03.291Z",
-    "updatedDate": "2026-12-09T12:10:53.810Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "AICHR | Weekly Volunteer Huddle (Online)",
@@ -189,7 +178,7 @@
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-12-09T00:15:37.073Z",
-    "updatedDate": "2026-12-09T12:10:53.810Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -200,7 +189,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-05-05T00:37:15.517Z",
-    "updatedDate": "2026-12-09T12:10:53.810Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "AICHR | Weekly Volunteer Huddle (Online)",
@@ -211,7 +200,7 @@
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-12-09T00:15:38.095Z",
-    "updatedDate": "2026-12-09T12:10:53.810Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -222,7 +211,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-10-02T06:17:07.225Z",
-    "updatedDate": "2026-12-09T12:10:53.811Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "AICHR | Weekly Volunteer Huddle (Online)",
@@ -233,7 +222,7 @@
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-12-09T00:15:39.120Z",
-    "updatedDate": "2026-12-09T12:10:53.811Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "AICHR | Weekly Volunteer Huddle (Online)",
@@ -244,7 +233,7 @@
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-12-09T06:12:41.261Z",
-    "updatedDate": "2026-12-09T12:10:53.811Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -255,7 +244,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-10-14T00:23:27.430Z",
-    "updatedDate": "2026-12-09T12:10:53.811Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -266,7 +255,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-05-05T00:37:15.725Z",
-    "updatedDate": "2026-12-09T12:10:53.811Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -277,7 +266,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-10-23T06:16:07.986Z",
-    "updatedDate": "2026-12-09T12:10:53.811Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -288,7 +277,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-11-11T06:10:07.721Z",
-    "updatedDate": "2026-12-09T12:10:53.811Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -299,7 +288,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-05-22T00:44:38.926Z",
-    "updatedDate": "2026-12-09T12:10:53.811Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -310,7 +299,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-11-25T06:10:29.042Z",
-    "updatedDate": "2026-12-09T12:10:53.811Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -321,7 +310,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-12-05T06:09:42.401Z",
-    "updatedDate": "2026-12-09T12:10:53.811Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -332,7 +321,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-06-19T00:57:09.734Z",
-    "updatedDate": "2026-12-09T12:10:53.811Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "Hampton Roads DevFest 2027",
@@ -356,7 +345,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-12-09T06:12:42.373Z",
-    "updatedDate": "2026-12-09T12:10:53.811Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -367,7 +356,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-07-17T00:33:17.915Z",
-    "updatedDate": "2026-12-09T12:10:53.811Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -378,7 +367,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-08-21T06:10:41.746Z",
-    "updatedDate": "2026-12-09T12:10:53.811Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -389,7 +378,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-09-18T06:16:50.162Z",
-    "updatedDate": "2026-12-09T12:10:53.811Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -400,7 +389,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-10-16T06:16:36.260Z",
-    "updatedDate": "2026-12-09T12:10:53.811Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -411,6 +400,6 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-11-20T06:10:31.705Z",
-    "updatedDate": "2026-12-09T12:10:53.811Z"
+    "updatedDate": "2026-12-09T18:08:07.079Z"
   }
 ]
