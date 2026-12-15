@@ -8,7 +8,7 @@
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-11-26T12:08:53.927Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z",
+    "updatedDate": "2026-12-15T18:08:56.904Z",
     "previousVersion": {
       "title": "🧜‍♀️ AICHR | AI From the Ground Up, Talk 1: LLM Foundations (Online)",
       "date": "2026-12-08T19:00:00.000Z"
@@ -23,7 +23,7 @@
     "group": "Information Systems Security Association ISSA Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-11-26T00:16:19.092Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z",
+    "updatedDate": "2026-12-15T18:08:56.904Z",
     "previousVersion": {
       "title": "Norfolk Cybersecurity Networking & Happy Hour",
       "date": "2027-01-25T18:30:00.000Z"
@@ -33,16 +33,12 @@
     "title": "(CS)²AI Symposium: AI in OT Cybersecurity: Governing, Defending, & Skills",
     "link": "https://www.meetup.com/norfolk-cyber-security-for-control-systems/events/317707230/",
     "date": "2026-12-16T18:00:00.000Z",
-    "description": "Join the **(CS)²AI Online™ Symposium** to explore AI governance, defensive strategies, and essential workforce skills for operational technology cybersecurity.\n\n**Event Agenda (*All times US Eastern*)**\n\n* 1:00 – 1:10pm Welcome and Intro Derek Harp\n* 1:10-1:55pm Segment 1 (Panel 1): **Governing AI in OT**\n* Who signs off when AI enters the control loop?\n* Sector guidance, board oversight, safe adoption, AI in insurance underwriting\n* Panelists:\n* Ahmed al Saleh\n* Bob Zinga\n* Reynaldo Gonzalez\n* Jeff Smith\n* 2:00-2:45pm Segment 2 (Panel 2): **AI for Defense and Critical Infrastructure Operations**\n* AI-assisted monitoring and anomaly detection, frontier vs. local models, AI tools and prompts for OT defenders\n* Panelists:\n* Sarah Freeman (Moderator)\n* Tyson Macaulay\n* Foluso Afelumo\n* (NIST representative TBN)\n* 2:50-3:35pm Segment 3 (Presentation): **Keep It On-Prem: Open-Source AI for OT Alert Triage, Threat Intel, and Asset Discovery**\n* Client Bodungen presents open-source research on pairing local LLMs with decision models. The combination makes private AI reliable enough to accelerate real OT security work. Almost nobody is talking about decision models yet, and they may be what makes private AI viable in industrial environments.\nThis is a working proof of concept, and you can run it yourself. What you'll see:\n• Why decision models matter. They add structure and consistency to LLM output, so results are dependable, not just plausible.\n• Real use cases. These include alert triage, OT threat intelligence, network analysis, and asset discovery.\n• Private by design. Everything runs locally, with no sensitive OT data leaving your environment.\n• Measured value. You'll see what the approach gains in time and analyst effort, and where it still falls short.\n• Open-source access. You'll get the project and a starting point for your own environment.\n* Presenter: Clint Bodungen\n* 3:40-4:25pm Segment 4 (Panel 3): **OT jobs & AI skills**\n* How AI is changing what OT security jobs require: skills, training, AI literacy, keeping humans in the loop\n* Panelists:\n* Daniel Crespo (Moderator)\n* Clark Liu\n* Christian Harter\n* 4:30-5:15pm Segment 5 (Fireside Chat): **Deferred No More: AI Requires Cybersecurity Debt Be Paid Up Now**\n* Today AI is everywhere. Businesses want to use it for many purposes, including in OT-heavy environments. Security teams also want to use AI to fight AI threats, which are growing with the emergence of Frontier AI models. CrowdStrike reports a threefold increase in agentic AI intrusions in H2 2026 to date, compared with H1 2026.\n\nWork needs to be done to enable both. OT-heavy environments are fragile. While some, in more regulated industries, are better secured, many companies are just now finding out that they are a target. Who knew that industrial refrigeration could be a target - as we all found out in late 2026?\n\nMany of these environments have been undersecured for decades due to a variety of reasons, accumulating enormous cyber debt. Networks are flat, identities shared, USB use is prolific, and vendors have unfettered access, to name a few. Putting AI on top of this sand castle will amplify existing vulnerabilities and introduce new risks.\n\nThis talk will address how to begin tackling today's common challenges in industrial environments, prioritize what needs to be done and follow through, and make the argument for more and better resources to improve cybersecurity posture and enable successful AI deployments.\n\n* Chatters:\n* Nadya Bartol\n* Michael Meason\n\nClick the link below to register for the event:\n***[https://events.zoom.us/ev/ArgCZrSHO7mb7-tv30KF0Ijc9Jiz8kz9nwzLDFtfOS7V-S9ooIIn~Anzd1H65Vrmp8wkCRSIZV1gw_GEtbzFHxrBKN8rJI2ULAEEDkMJWp1iTQTucQF8SAlWOIakJGPrcFJRMFiJFUCAF-g](https://events.zoom.us/ev/ArgCZrSHO7mb7-tv30KF0Ijc9Jiz8kz9nwzLDFtfOS7V-S9ooIIn~Anzd1H65Vrmp8wkCRSIZV1gw_GEtbzFHxrBKN8rJI2ULAEEDkMJWp1iTQTucQF8SAlWOIakJGPrcFJRMFiJFUCAF-g)***\n\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\nBecoming a paid member is quick and easy (and helps us keep offering free educational opportunities!).\n\nPlease join now! [https://www.cs2ai.org/plans-pricing](https://www.cs2ai.org/plans-pricing)\n\nAll past seminars and symposiums are available to paid [CS2AI.ORG](http://cs2ai.org/) members. Check out the Resources area of our website in the Members Portal [https://www.cs2ai.org/](https://www.cs2ai.org/)\n\nCertificates for Professional Development/Continuing Education Units (PDUs/CEUs) are available for all registered individuals who attend at least one hour of the event. [https://www.cs2ai.org/get-involved](https://www.cs2ai.org/get-involved)\n\n\\*Please note that (CS)²AI Online™ events are provided free of charge as educational career development content through the support of our paid members and the generous contributions of our corporate Strategic Alliance Partners.\n\nContact information used in registering for our directly supported seminars may be shared with sponsors funding those specific events. Unless noted on our Zoom Event registration page, all events are open for direct funding support.\n\n© Control System Cyber Security Association International 2026",
+    "description": "### (CS)²AI Online™ Symposium: AI in OT Cybersecurity: Governing, Defending, & Skills to Use It\n\n**Date:** Wednesday, December 16, 2026\n**Time:** 1:00 PM – 5:15 PM US Eastern\n**Location:** Live Online \\(Free Registration \\| CEU Credits Available\\)\n\n#### About the Event\n\nArtificial intelligence is rapidly entering industrial and operational technology (OT) environments, creating urgent new questions around risk, defense, and workforce readiness. Join the **(CS)²AI Online™ Symposium** for a focused, half-day program exploring AI governance, defensive strategies, local open-source deployments, and the essential skills required for today's OT cybersecurity professionals.\nWhether you are establishing board-level oversight, deploying AI-assisted anomaly detection, or tackling decades of legacy cyber debt before introducing new AI tools, this symposium delivers actionable insights from leading practitioners and researchers across the industrial security community.\n\n#### Event Agenda (All Times US Eastern)\n\n* **1:00 PM – 1:10 PM \\| Welcome & Introduction**\n* **Speaker:** Derek Harp\n* **1:10 PM – 1:55 PM \\| Segment 1 \\(Panel\\): Governing AI in OT**\n* *Who signs off when AI enters the control loop?* This panel examines sector-specific guidance, board oversight, safe AI adoption frameworks, and how AI is reshaping insurance underwriting for industrial operations.\n* **Panelists:** Ahmed al Saleh, Bob Zinga, Reynaldo Gonzalez, and Jeff Smith\n* **2:00 PM – 2:45 PM \\| Segment 2 \\(Panel\\): AI for Defense and Critical Infrastructure Operations**\n* Explore practical applications of AI-assisted monitoring and anomaly detection, the trade-offs between frontier and local models, and real-world AI tools and prompts built for OT defenders.\n* **Panelists:** Sarah Freeman (Moderator), Tyson Macaulay, Foluso Afelumo, and a NIST Representative (TBN)\n* **2:50 PM – 3:35 PM \\| Segment 3 \\(Presentation\\): Keep It On\\-Prem: Open\\-Source AI for OT Alert Triage\\, Threat Intel\\, and Asset Discovery**\n* Clint Bodungen presents open-source research on pairing local LLMs with decision models to add structure, consistency, and reliability to private AI—keeping sensitive OT data strictly on-premises. Discover a working proof of concept you can run in your own environment, complete with measured time-savings, known limitations, and practical use cases across alert triage, OT threat intelligence, network analysis, and asset discovery.\n* **Presenter:** Clint Bodungen\n* **3:40 PM – 4:25 PM \\| Segment 4 \\(Panel\\): OT Jobs & AI Skills**\n* Discover how AI is reshaping OT security roles, including evolving job requirements, hands-on training, building organizational AI literacy, and keeping humans firmly in the loop.\n* **Panelists:** Daniel Crespo (Moderator), Clark Liu, and Christian Harter\n* **4:30 PM – 5:15 PM \\| Segment 5 \\(Fireside Chat\\): Deferred No More: AI Requires Cybersecurity Debt Be Paid Up Now**\n* With agentic AI intrusions surging and recent real-world incidents proving even overlooked systems like industrial refrigeration are targets, layering AI onto fragile, undersecured OT networks—marked by flat architectures, shared identities, prolific USB use, and unfettered vendor access—only amplifies risk. This fireside chat unpacks how to prioritize foundational remediation, secure executive resources, and build a resilient posture capable of supporting safe AI deployment.\n* **Speakers:** Nadya Bartol and Michael Meason\n\n#### Who Should Attend\n\n* OT/ICS Cybersecurity Practitioners, Engineers, and Architects\n* CISOs, Risk Managers, and Board Governance Leaders\n* Critical Infrastructure Defenders and SOC Analysts\n* Industrial Operations Managers and Workforce Development Leaders\n\n**Register today at [CS2AI.org](https://events.zoom.us/ev/ArgCZrSHO7mb7-tv30KF0Ijc9Jiz8kz9nwzLDFtfOS7V-S9ooIIn~Anzd1H65Vrmp8wkCRSIZV1gw_GEtbzFHxrBKN8rJI2ULAEEDkMJWp1iTQTucQF8SAlWOIakJGPrcFJRMFiJFUCAF-g) to reserve your spot.**\n\nClick the link below to register for the event:\n***[https://events.zoom.us/ev/ArgCZrSHO7mb7-tv30KF0Ijc9Jiz8kz9nwzLDFtfOS7V-S9ooIIn~Anzd1H65Vrmp8wkCRSIZV1gw_GEtbzFHxrBKN8rJI2ULAEEDkMJWp1iTQTucQF8SAlWOIakJGPrcFJRMFiJFUCAF-g](https://events.zoom.us/ev/ArgCZrSHO7mb7-tv30KF0Ijc9Jiz8kz9nwzLDFtfOS7V-S9ooIIn~Anzd1H65Vrmp8wkCRSIZV1gw_GEtbzFHxrBKN8rJI2ULAEEDkMJWp1iTQTucQF8SAlWOIakJGPrcFJRMFiJFUCAF-g)***\n\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\nBecoming a paid member is quick and easy (and helps us keep offering free educational opportunities!).\n\nPlease join now! [https://www.cs2ai.org/plans-pricing](https://www.cs2ai.org/plans-pricing)\n\nAll past seminars and symposiums are available to paid [CS2AI.ORG](http://cs2ai.org/) members. Check out the Resources area of our website in the Members Portal [https://www.cs2ai.org/](https://www.cs2ai.org/)\n\nCertificates for Professional Development/Continuing Education Units (PDUs/CEUs) are available for all registered individuals who attend at least one hour of the event. [https://www.cs2ai.org/get-involved](https://www.cs2ai.org/get-involved)\n\n\\*Please note that (CS)²AI Online™ events are provided free of charge as educational career development content through the support of our paid members and the generous contributions of our corporate Strategic Alliance Partners.\n\nContact information used in registering for our directly supported seminars may be shared with sponsors funding those specific events. Unless noted on our Zoom Event registration page, all events are open for direct funding support.\n\n© Control System Cyber Security Association International 2026",
     "source": "meetup",
     "group": "Hampton Roads Cyber Security for Control Systems",
     "featuredEvent": false,
     "createdDate": "2026-12-05T00:16:15.463Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z",
-    "previousVersion": {
-      "title": "(CS)²AI Symposium: AI in OT Cybersecurity: Governing, Defending, & Skills",
-      "date": "2026-12-17T18:00:00.000Z"
-    }
+    "updatedDate": "2026-12-15T18:08:56.904Z"
   },
   {
     "title": "Cybersecurity Social/Happy Hour meetup for networking, meeting new people",
@@ -53,7 +49,7 @@
     "group": "Information Systems Security Association ISSA Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-11-27T00:16:31.626Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "updatedDate": "2026-12-15T18:08:56.904Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -64,7 +60,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-11-28T00:15:52.057Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "updatedDate": "2026-12-15T18:08:56.904Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -75,7 +71,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-12-03T00:21:46.005Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "updatedDate": "2026-12-15T18:08:56.904Z"
   },
   {
     "title": "AI From the Inside Out, Talk 2: Tokens (Online)",
@@ -86,7 +82,7 @@
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-12-02T12:12:02.568Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z",
+    "updatedDate": "2026-12-15T18:08:56.904Z",
     "previousVersion": {
       "title": "AI From the Ground Up, Talk 2: The ChatGPT Web UI (Online)",
       "date": "2026-12-29T19:00:00.000Z"
@@ -101,7 +97,7 @@
     "group": "Information Systems Security Association ISSA Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-12-15T00:18:36.027Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "updatedDate": "2026-12-15T18:08:56.904Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -112,7 +108,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-09-02T00:26:15.751Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "updatedDate": "2026-12-15T18:08:56.904Z"
   },
   {
     "title": "AICHR | Weekly Volunteer Huddle (Online)",
@@ -123,7 +119,7 @@
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-12-09T00:15:34.072Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "updatedDate": "2026-12-15T18:08:56.904Z"
   },
   {
     "title": "AI From the Inside Out, Talk 3: Attention and the Stack (Online)",
@@ -134,7 +130,7 @@
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-12-02T12:12:03.876Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z",
+    "updatedDate": "2026-12-15T18:08:56.904Z",
     "previousVersion": {
       "title": "AI From the Ground Up, Talk 3: The Apps (Online)",
       "date": "2027-01-12T19:00:00.000Z"
@@ -142,14 +138,14 @@
   },
   {
     "title": "AICHR | Weekly Volunteer Huddle (Online)",
-    "link": "https://www.meetup.com/aicollectivehr/events/gjwhcvykccbrb/",
+    "link": "https://www.meetup.com/aicollectivehr/events/317835723/",
     "date": "2027-01-13T23:00:00.000Z",
     "description": "Our weekly online huddle for AICHR volunteers: 60 minutes on Wednesdays to plan the next two weeks of events, fill volunteer spots, and knock out one task together. New volunteers are welcome any week.\n🗓 Agenda\n\n* Welcome and intros for anyone new\n* Wins of the week: something you built or learned with AI\n* Upcoming events: walk the next two weeks and fill spots for check-in, photos, setup and teardown\n* Work session: pick up one open task, like promo posts, listing checks, outreach or photo uploads\n* AI tip of the week and wrap\n\n🤖 Try this before the call\nAsk your AI: \"Here are my skills and the hours I have free this month: [list]. Suggest three ways I could help a local AI community run its events, and what I'd learn from each.\" Bring your favorite answer to the huddle.\n🙋 Who should come\nCurrent AICHR volunteers, and anyone in Hampton Roads curious about helping run AI events. No experience needed.\n❓ FAQs\nWhere is it? Online. The video link shows on this page once you RSVP.\nDoes it cost anything? No, it's free.\nDo I have to come every week? No. Drop in whenever you can.\n\n**🤝 Organizers & partners**\n**Organizers**\n[The AI Collective Hampton Roads](https://linktr.ee/aicollectivehr)\n**Platinum partners**\n[TechArk](https://gotechark.com/)\n[Regent University](https://www.regent.edu/)\n[ECPI University](https://www.ecpi.edu/)\n[Hampton Roads Chamber Foundation](https://hrchamber.com/)\n[Retail Alliance](https://retailalliance.com/) & [Retail Alliance Foundation](https://retailalliance.com/about-us/foundation/programs/)\n[The HIVE + City of Virginia Beach](https://yesvirginiabeach.com/the-hive)\n**Bronze partners**\n[Assembly](https://www.assemblynfk.com/)\n[757 Collab](https://757collab.org/)\n**🌍 Our parent org**\n[The AI Collective](https://www.aicollective.com/) is a global non-profit community uniting 1.3 million+ pioneers – founders, researchers, operators, and investors – exploring the frontier of AI in major tech hubs worldwide. Through events, workshops, and community-led research, we empower the AI ecosystem to collaboratively steer AI’s future toward trust, openness, and human flourishing.\nAll attendees and organizers at events affiliated with The AI Collective agree to our [privacy policy](https://www.aicollective.com/files/Data%20Privacy%20and%20Use%20Policy%20~%20The%20AI%20Collective.pdf) and are subject to our [code of conduct](https://www.aicollective.com/files/Code%20of%20Conduct%20~%20The%20AI%20Collective.pdf). Additionally, by registering for this event, you agree to The AI Collective Hampton Roads chapter [photo & video policy](https://sites.google.com/view/aicollectivehr/policies/photo-video).",
     "source": "meetup",
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
-    "createdDate": "2026-12-09T00:15:36.069Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "createdDate": "2026-12-15T18:08:26.052Z",
+    "updatedDate": "2026-12-15T18:08:26.052Z"
   },
   {
     "title": "WSDG January Technical Presentation",
@@ -160,7 +156,7 @@
     "group": "The Williamsburg Software Developers Group",
     "featuredEvent": false,
     "createdDate": "2026-12-14T00:19:50.785Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "updatedDate": "2026-12-15T18:08:56.904Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -171,18 +167,18 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-09-04T06:16:03.291Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "updatedDate": "2026-12-15T18:08:56.904Z"
   },
   {
     "title": "AICHR | Weekly Volunteer Huddle (Online)",
-    "link": "https://www.meetup.com/aicollectivehr/events/gjwhcvykccbbc/",
+    "link": "https://www.meetup.com/aicollectivehr/events/317835724/",
     "date": "2027-01-20T23:00:00.000Z",
     "description": "Our weekly online huddle for AICHR volunteers: 60 minutes on Wednesdays to plan the next two weeks of events, fill volunteer spots, and knock out one task together. New volunteers are welcome any week.\n🗓 Agenda\n\n* Welcome and intros for anyone new\n* Wins of the week: something you built or learned with AI\n* Upcoming events: walk the next two weeks and fill spots for check-in, photos, setup and teardown\n* Work session: pick up one open task, like promo posts, listing checks, outreach or photo uploads\n* AI tip of the week and wrap\n\n🤖 Try this before the call\nAsk your AI: \"Here are my skills and the hours I have free this month: [list]. Suggest three ways I could help a local AI community run its events, and what I'd learn from each.\" Bring your favorite answer to the huddle.\n🙋 Who should come\nCurrent AICHR volunteers, and anyone in Hampton Roads curious about helping run AI events. No experience needed.\n❓ FAQs\nWhere is it? Online. The video link shows on this page once you RSVP.\nDoes it cost anything? No, it's free.\nDo I have to come every week? No. Drop in whenever you can.\n\n**🤝 Organizers & partners**\n**Organizers**\n[The AI Collective Hampton Roads](https://linktr.ee/aicollectivehr)\n**Platinum partners**\n[TechArk](https://gotechark.com/)\n[Regent University](https://www.regent.edu/)\n[ECPI University](https://www.ecpi.edu/)\n[Hampton Roads Chamber Foundation](https://hrchamber.com/)\n[Retail Alliance](https://retailalliance.com/) & [Retail Alliance Foundation](https://retailalliance.com/about-us/foundation/programs/)\n[The HIVE + City of Virginia Beach](https://yesvirginiabeach.com/the-hive)\n**Bronze partners**\n[Assembly](https://www.assemblynfk.com/)\n[757 Collab](https://757collab.org/)\n**🌍 Our parent org**\n[The AI Collective](https://www.aicollective.com/) is a global non-profit community uniting 1.3 million+ pioneers – founders, researchers, operators, and investors – exploring the frontier of AI in major tech hubs worldwide. Through events, workshops, and community-led research, we empower the AI ecosystem to collaboratively steer AI’s future toward trust, openness, and human flourishing.\nAll attendees and organizers at events affiliated with The AI Collective agree to our [privacy policy](https://www.aicollective.com/files/Data%20Privacy%20and%20Use%20Policy%20~%20The%20AI%20Collective.pdf) and are subject to our [code of conduct](https://www.aicollective.com/files/Code%20of%20Conduct%20~%20The%20AI%20Collective.pdf). Additionally, by registering for this event, you agree to The AI Collective Hampton Roads chapter [photo & video policy](https://sites.google.com/view/aicollectivehr/policies/photo-video).",
     "source": "meetup",
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
-    "createdDate": "2026-12-09T00:15:37.073Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "createdDate": "2026-12-15T18:08:27.090Z",
+    "updatedDate": "2026-12-15T18:08:27.090Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -193,18 +189,18 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-05-05T00:37:15.517Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "updatedDate": "2026-12-15T18:08:56.904Z"
   },
   {
     "title": "AICHR | Weekly Volunteer Huddle (Online)",
-    "link": "https://www.meetup.com/aicollectivehr/events/gjwhcvykccbkc/",
+    "link": "https://www.meetup.com/aicollectivehr/events/317835725/",
     "date": "2027-01-27T23:00:00.000Z",
     "description": "Our weekly online huddle for AICHR volunteers: 60 minutes on Wednesdays to plan the next two weeks of events, fill volunteer spots, and knock out one task together. New volunteers are welcome any week.\n🗓 Agenda\n\n* Welcome and intros for anyone new\n* Wins of the week: something you built or learned with AI\n* Upcoming events: walk the next two weeks and fill spots for check-in, photos, setup and teardown\n* Work session: pick up one open task, like promo posts, listing checks, outreach or photo uploads\n* AI tip of the week and wrap\n\n🤖 Try this before the call\nAsk your AI: \"Here are my skills and the hours I have free this month: [list]. Suggest three ways I could help a local AI community run its events, and what I'd learn from each.\" Bring your favorite answer to the huddle.\n🙋 Who should come\nCurrent AICHR volunteers, and anyone in Hampton Roads curious about helping run AI events. No experience needed.\n❓ FAQs\nWhere is it? Online. The video link shows on this page once you RSVP.\nDoes it cost anything? No, it's free.\nDo I have to come every week? No. Drop in whenever you can.\n\n**🤝 Organizers & partners**\n**Organizers**\n[The AI Collective Hampton Roads](https://linktr.ee/aicollectivehr)\n**Platinum partners**\n[TechArk](https://gotechark.com/)\n[Regent University](https://www.regent.edu/)\n[ECPI University](https://www.ecpi.edu/)\n[Hampton Roads Chamber Foundation](https://hrchamber.com/)\n[Retail Alliance](https://retailalliance.com/) & [Retail Alliance Foundation](https://retailalliance.com/about-us/foundation/programs/)\n[The HIVE + City of Virginia Beach](https://yesvirginiabeach.com/the-hive)\n**Bronze partners**\n[Assembly](https://www.assemblynfk.com/)\n[757 Collab](https://757collab.org/)\n**🌍 Our parent org**\n[The AI Collective](https://www.aicollective.com/) is a global non-profit community uniting 1.3 million+ pioneers – founders, researchers, operators, and investors – exploring the frontier of AI in major tech hubs worldwide. Through events, workshops, and community-led research, we empower the AI ecosystem to collaboratively steer AI’s future toward trust, openness, and human flourishing.\nAll attendees and organizers at events affiliated with The AI Collective agree to our [privacy policy](https://www.aicollective.com/files/Data%20Privacy%20and%20Use%20Policy%20~%20The%20AI%20Collective.pdf) and are subject to our [code of conduct](https://www.aicollective.com/files/Code%20of%20Conduct%20~%20The%20AI%20Collective.pdf). Additionally, by registering for this event, you agree to The AI Collective Hampton Roads chapter [photo & video policy](https://sites.google.com/view/aicollectivehr/policies/photo-video).",
     "source": "meetup",
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
-    "createdDate": "2026-12-09T00:15:38.095Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "createdDate": "2026-12-15T18:08:28.055Z",
+    "updatedDate": "2026-12-15T18:08:28.055Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -215,29 +211,29 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-10-02T06:17:07.225Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "updatedDate": "2026-12-15T18:08:56.904Z"
   },
   {
     "title": "AICHR | Weekly Volunteer Huddle (Online)",
-    "link": "https://www.meetup.com/aicollectivehr/events/gjwhcvykcdbfb/",
+    "link": "https://www.meetup.com/aicollectivehr/events/317835726/",
     "date": "2027-02-03T23:00:00.000Z",
     "description": "Our weekly online huddle for AICHR volunteers: 60 minutes on Wednesdays to plan the next two weeks of events, fill volunteer spots, and knock out one task together. New volunteers are welcome any week.\n🗓 Agenda\n\n* Welcome and intros for anyone new\n* Wins of the week: something you built or learned with AI\n* Upcoming events: walk the next two weeks and fill spots for check-in, photos, setup and teardown\n* Work session: pick up one open task, like promo posts, listing checks, outreach or photo uploads\n* AI tip of the week and wrap\n\n🤖 Try this before the call\nAsk your AI: \"Here are my skills and the hours I have free this month: [list]. Suggest three ways I could help a local AI community run its events, and what I'd learn from each.\" Bring your favorite answer to the huddle.\n🙋 Who should come\nCurrent AICHR volunteers, and anyone in Hampton Roads curious about helping run AI events. No experience needed.\n❓ FAQs\nWhere is it? Online. The video link shows on this page once you RSVP.\nDoes it cost anything? No, it's free.\nDo I have to come every week? No. Drop in whenever you can.\n\n**🤝 Organizers & partners**\n**Organizers**\n[The AI Collective Hampton Roads](https://linktr.ee/aicollectivehr)\n**Platinum partners**\n[TechArk](https://gotechark.com/)\n[Regent University](https://www.regent.edu/)\n[ECPI University](https://www.ecpi.edu/)\n[Hampton Roads Chamber Foundation](https://hrchamber.com/)\n[Retail Alliance](https://retailalliance.com/) & [Retail Alliance Foundation](https://retailalliance.com/about-us/foundation/programs/)\n[The HIVE + City of Virginia Beach](https://yesvirginiabeach.com/the-hive)\n**Bronze partners**\n[Assembly](https://www.assemblynfk.com/)\n[757 Collab](https://757collab.org/)\n**🌍 Our parent org**\n[The AI Collective](https://www.aicollective.com/) is a global non-profit community uniting 1.3 million+ pioneers – founders, researchers, operators, and investors – exploring the frontier of AI in major tech hubs worldwide. Through events, workshops, and community-led research, we empower the AI ecosystem to collaboratively steer AI’s future toward trust, openness, and human flourishing.\nAll attendees and organizers at events affiliated with The AI Collective agree to our [privacy policy](https://www.aicollective.com/files/Data%20Privacy%20and%20Use%20Policy%20~%20The%20AI%20Collective.pdf) and are subject to our [code of conduct](https://www.aicollective.com/files/Code%20of%20Conduct%20~%20The%20AI%20Collective.pdf). Additionally, by registering for this event, you agree to The AI Collective Hampton Roads chapter [photo & video policy](https://sites.google.com/view/aicollectivehr/policies/photo-video).",
     "source": "meetup",
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
-    "createdDate": "2026-12-09T00:15:39.120Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "createdDate": "2026-12-15T18:08:29.084Z",
+    "updatedDate": "2026-12-15T18:08:29.084Z"
   },
   {
     "title": "AICHR | Weekly Volunteer Huddle (Online)",
-    "link": "https://www.meetup.com/aicollectivehr/events/gjwhcvykcdbnb/",
+    "link": "https://www.meetup.com/aicollectivehr/events/317835727/",
     "date": "2027-02-10T23:00:00.000Z",
     "description": "Our weekly online huddle for AICHR volunteers: 60 minutes on Wednesdays to plan the next two weeks of events, fill volunteer spots, and knock out one task together. New volunteers are welcome any week.\n🗓 Agenda\n\n* Welcome and intros for anyone new\n* Wins of the week: something you built or learned with AI\n* Upcoming events: walk the next two weeks and fill spots for check-in, photos, setup and teardown\n* Work session: pick up one open task, like promo posts, listing checks, outreach or photo uploads\n* AI tip of the week and wrap\n\n🤖 Try this before the call\nAsk your AI: \"Here are my skills and the hours I have free this month: [list]. Suggest three ways I could help a local AI community run its events, and what I'd learn from each.\" Bring your favorite answer to the huddle.\n🙋 Who should come\nCurrent AICHR volunteers, and anyone in Hampton Roads curious about helping run AI events. No experience needed.\n❓ FAQs\nWhere is it? Online. The video link shows on this page once you RSVP.\nDoes it cost anything? No, it's free.\nDo I have to come every week? No. Drop in whenever you can.\n\n**🤝 Organizers & partners**\n**Organizers**\n[The AI Collective Hampton Roads](https://linktr.ee/aicollectivehr)\n**Platinum partners**\n[TechArk](https://gotechark.com/)\n[Regent University](https://www.regent.edu/)\n[ECPI University](https://www.ecpi.edu/)\n[Hampton Roads Chamber Foundation](https://hrchamber.com/)\n[Retail Alliance](https://retailalliance.com/) & [Retail Alliance Foundation](https://retailalliance.com/about-us/foundation/programs/)\n[The HIVE + City of Virginia Beach](https://yesvirginiabeach.com/the-hive)\n**Bronze partners**\n[Assembly](https://www.assemblynfk.com/)\n[757 Collab](https://757collab.org/)\n**🌍 Our parent org**\n[The AI Collective](https://www.aicollective.com/) is a global non-profit community uniting 1.3 million+ pioneers – founders, researchers, operators, and investors – exploring the frontier of AI in major tech hubs worldwide. Through events, workshops, and community-led research, we empower the AI ecosystem to collaboratively steer AI’s future toward trust, openness, and human flourishing.\nAll attendees and organizers at events affiliated with The AI Collective agree to our [privacy policy](https://www.aicollective.com/files/Data%20Privacy%20and%20Use%20Policy%20~%20The%20AI%20Collective.pdf) and are subject to our [code of conduct](https://www.aicollective.com/files/Code%20of%20Conduct%20~%20The%20AI%20Collective.pdf). Additionally, by registering for this event, you agree to The AI Collective Hampton Roads chapter [photo & video policy](https://sites.google.com/view/aicollectivehr/policies/photo-video).",
     "source": "meetup",
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
-    "createdDate": "2026-12-09T06:12:41.261Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "createdDate": "2026-12-15T18:08:30.055Z",
+    "updatedDate": "2026-12-15T18:08:30.055Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -248,7 +244,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-10-14T00:23:27.430Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "updatedDate": "2026-12-15T18:08:56.904Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -259,7 +255,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-05-05T00:37:15.725Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "updatedDate": "2026-12-15T18:08:56.904Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -270,7 +266,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-10-23T06:16:07.986Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "updatedDate": "2026-12-15T18:08:56.904Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -281,7 +277,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-11-11T06:10:07.721Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "updatedDate": "2026-12-15T18:08:56.904Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -292,7 +288,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-05-22T00:44:38.926Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "updatedDate": "2026-12-15T18:08:56.904Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -303,7 +299,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-11-25T06:10:29.042Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "updatedDate": "2026-12-15T18:08:56.904Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -314,7 +310,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-12-05T06:09:42.401Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "updatedDate": "2026-12-15T18:08:56.904Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -325,7 +321,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-06-19T00:57:09.734Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "updatedDate": "2026-12-15T18:08:56.904Z"
   },
   {
     "title": "Hampton Roads DevFest 2027",
@@ -349,7 +345,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-12-09T06:12:42.373Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "updatedDate": "2026-12-15T18:08:56.904Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -360,7 +356,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-07-17T00:33:17.915Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "updatedDate": "2026-12-15T18:08:56.904Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -371,7 +367,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-08-21T06:10:41.746Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "updatedDate": "2026-12-15T18:08:56.904Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -382,7 +378,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-09-18T06:16:50.162Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "updatedDate": "2026-12-15T18:08:56.904Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -393,7 +389,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-10-16T06:16:36.260Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "updatedDate": "2026-12-15T18:08:56.904Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -404,6 +400,6 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-11-20T06:10:31.705Z",
-    "updatedDate": "2026-12-15T12:10:41.623Z"
+    "updatedDate": "2026-12-15T18:08:56.904Z"
   }
 ]
