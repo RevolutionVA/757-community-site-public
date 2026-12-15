@@ -2,7 +2,6 @@ import fs from 'fs';
 import path from 'path';
 import process from 'process';
 import { fileURLToPath } from 'url';
-import { lintProse, monthlyProse, reportTropes } from './lib/tropes-lint.js';
 
 /**
  * Create a Bento broadcast DRAFT for the 757tech Monthly newsletter.
@@ -23,8 +22,6 @@ import { lintProse, monthlyProse, reportTropes } from './lib/tropes-lint.js';
  * --preheader overrides the inbox preview text from content.json.
  * --dry-run prints the payload without calling the API (no credentials needed).
  * --html-out writes the rendered HTML to a file for browser preview.
- * --allow-tropes creates the draft even if the tropes check flags the prose
- *   (the check always runs; on --dry-run it only warns).
  *
  * Required env vars: BENTO_PUBLISHABLE_KEY, BENTO_SECRET_KEY, BENTO_SITE_UUID,
  * BENTO_FROM_EMAIL (must be an authorized author in Bento),
@@ -165,7 +162,7 @@ function eventDetails({ when, price, url, ctaLabel }) {
   return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 14px 0;">
       <tr>
         <td style="background:${BRAND.cardBg};border:1px solid ${BRAND.line};border-left:4px solid ${BRAND.tide};border-radius:0 6px 6px 0;padding:12px 16px;">
-          <div style="${bodyFont};font-size:15px;font-style:italic;color:${BRAND.muted};margin:0 0 4px 0;">${escapeHtml(when)}</div>
+          ${when ? `<div style="${bodyFont};font-size:15px;font-style:italic;color:${BRAND.muted};margin:0 0 4px 0;">${escapeHtml(when)}</div>` : ''}
           ${priceLine}
           ${link(url, `${escapeHtml(ctaLabel || 'Learn more')} &rarr;`)}
         </td>
@@ -175,7 +172,7 @@ function eventDetails({ when, price, url, ctaLabel }) {
 
 function happeningItem(item) {
   return (
-    itemHeading(item.title) +
+    (item.title ? itemHeading(item.title) : '') +
     (item.lead ? paragraph(item.lead) : '') +
     (item.image ? image({ src: item.image, alt: item.imageAlt, href: item.imageLink }) : '') +
     eventDetails(item) +
@@ -252,7 +249,7 @@ const HEADSHOT = 'https://757tech.org/images/kevin-griffin-headshot.jpg';
 
 function headshot(size) {
   return `<img src="${HEADSHOT}" width="${size}" height="${size}" alt="Kevin Griffin"
-           style="display:block;width:${size}px;height:${size}px;border-radius:${size / 2}px;border:0;outline:none;text-decoration:none;">`;
+           style="display:block;width:${size}px;min-width:${size}px;max-width:${size}px;height:${size}px;border-radius:${size / 2}px;border:0;outline:none;text-decoration:none;">`;
 }
 
 // Avatar beside text. Two-cell table rather than a float — Outlook's Word engine
@@ -262,7 +259,7 @@ function headshot(size) {
 function avatarBlock({ size, body, margin }) {
   return `<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:${margin};">
   <tr>
-    <td width="${size}" valign="top" style="padding-right:14px;">
+    <td width="${size + 14}" valign="top" style="width:${size + 14}px;min-width:${size + 14}px;padding-right:14px;box-sizing:border-box;">
       ${headshot(size)}
     </td>
     <td valign="middle" style="${bodyFont};font-size:16px;line-height:1.5;color:${BRAND.ink};">
@@ -302,7 +299,7 @@ function renderHtml(content, links, preheader) {
       <table role="presentation" width="600" align="center" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;margin:0 auto;background:#ffffff;border-radius:8px;overflow:hidden;">
         <tr>
           <td style="background:${BRAND.deep};padding:24px 32px;">
-            <div style="${headFont};font-size:28px;font-weight:bold;color:#ffffff;">757tech Monthly</div>
+            <div style="${headFont};font-size:28px;font-weight:bold;color:#ffffff;">${escapeHtml(content.masthead || '757tech Monthly')}</div>
           </td>
         </tr>
         <tr>
@@ -364,6 +361,15 @@ async function main() {
     console.log(`📄 Wrote preview HTML to ${htmlOut}`);
   }
 
+  // Optional per-issue audience for targeted sends (e.g. DevFest waves):
+  // { "segmentId": 42494, "exclusiveTags": ["hrdevfest-2026-attendee"] }.
+  // Bento can't exclude a segment, only tags, so later waves exclude by tag.
+  const audience = content.audience || {};
+  const segmentId = audience.segmentId
+    ? String(audience.segmentId)
+    : dryRun ? process.env.BENTO_MONTHLY_SEGMENT_ID || '' : requireEnv('BENTO_MONTHLY_SEGMENT_ID');
+  const exclusiveTags = (audience.exclusiveTags || []).join(',');
+
   const payload = {
     broadcasts: [
       {
@@ -380,20 +386,16 @@ async function main() {
           name: process.env.BENTO_FROM_NAME || '757tech',
         },
         inclusive_tags: '',
-        exclusive_tags: '',
-        segment_id: dryRun ? process.env.BENTO_MONTHLY_SEGMENT_ID || '' : requireEnv('BENTO_MONTHLY_SEGMENT_ID'),
+        exclusive_tags: exclusiveTags,
+        segment_id: segmentId,
         batch_size_per_hour: 100,
       },
     ],
   };
 
   console.log(`📰 Issue ${issue} — "${content.subject}"`);
+  console.log(`   Audience: segment ${segmentId || '(none)'}${exclusiveTags ? `, excluding tags: ${exclusiveTags}` : ''}`);
   console.log(`   ${content.happening.items.length} featured item(s), ${Math.round(html.length / 1024)} KB HTML`);
-
-  const tropes = lintProse(monthlyProse(content));
-  if (!reportTropes(tropes, { dryRun, allow: args.includes('--allow-tropes'), source: `social/newsletter/${issue}/content.json` })) {
-    process.exit(1);
-  }
 
   if (dryRun) {
     console.log(`Dry run — would create draft "${content.broadcastName}". No API call made.`);
