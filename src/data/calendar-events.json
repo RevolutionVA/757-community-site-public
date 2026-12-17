@@ -1,16 +1,5 @@
 [
   {
-    "title": "Cybersecurity Social/Happy Hour meetup for networking, meeting new people",
-    "link": "https://www.meetup.com/issa-hampton-roads/events/317599540/",
-    "date": "2026-12-16T23:00:00.000Z",
-    "description": "Information Security and Cybersecurity professionals, come out and meet some new people. Have a night out on the town. Meet new people with similar interests. We love connecting with people who have similar interests. Whether you thinking about entering cybersecurity, recently entered, or seasoned, we welcome all to come out and drink some beers with us, or not drink with us. We want to meet you, to meet new people. We had enough of the virtual world with covid. Lets get back out and start meeting people again.\n\nThe Information Systems Security Association of Hampton Roads (ISSA-HR) is setting up social events throughout Hampton Roads to give Cyber Security Professionals and those interested in the subject a place to: Get Together, Share Stories, Learn Information, Meet New People.\nI﻿SSA-HR has years of Cyber Security knowledge that we are happy to give. Our organization is here to promote Cyber Security and bring up the next generation of Cyber Security Professionals.\n\nLocation: **The Casual Pint**: 3380 Princess Anne Rd, Ste 111, Virginia Beach, VA 23456\nTime: **6:00 - 8:00 PM**",
-    "source": "meetup",
-    "group": "Information Systems Security Association ISSA Hampton Roads",
-    "featuredEvent": false,
-    "createdDate": "2026-11-27T00:16:31.626Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
-  },
-  {
     "title": "Bitcoin meetup Open Discussion",
     "link": "https://www.meetup.com/virginia-beach-bitcoin/events/317611676/",
     "date": "2026-12-17T23:30:00.000Z",
@@ -19,7 +8,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-11-28T00:15:52.057Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -30,7 +19,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-12-03T00:21:46.005Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   },
   {
     "title": "AI From the Inside Out, Talk 2: Tokens (Online)",
@@ -41,7 +30,7 @@
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-12-02T12:12:02.568Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z",
+    "updatedDate": "2026-12-17T00:13:22.008Z",
     "previousVersion": {
       "title": "AI From the Ground Up, Talk 2: The ChatGPT Web UI (Online)",
       "date": "2026-12-29T19:00:00.000Z"
@@ -56,18 +45,18 @@
     "group": "Information Systems Security Association ISSA Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-12-15T00:18:36.027Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   },
   {
     "title": "Peninsula Builders Study Group",
-    "link": "https://www.meetup.com/757dev/events/tbxfztykccbhb/",
+    "link": "https://www.meetup.com/757dev/events/317854174/",
     "date": "2027-01-05T23:00:00.000Z",
     "description": "New AI tools are dropping every week. Bookmarks are piling up. “To-be-studied” lists are growing faster than we can keep up with.\n\nSound familiar?\n\nPeninsula Builders Study Group is a local initiative for students and developers of the Peninsula area who want to stop *meaning to learn* and start actually doing it—together.\n\nThere’s no pressure to be an expert, and no bootcamp intensity. Just a consistent habit, a room full of curious people, and the accountability that comes from showing up.\n\n**Things to bring:**\n\n* Laptop\n\n**Session details:**\n🕕 Time: 6:00 PM – 7:30 PM\n📍 Location: Christopher Newport University (Luter 170)\n🔁 Frequency: Bi-weekly (Tuesdays)\n\n**Stay connected:**\nJoin Slack: https://docs.google.com/forms/d/e/1FAIpQLSflVL1WYj3NpiSZ2o7QjJW17-HojU3wPyeeQVIWhKI_4OtFPQ/viewform?usp=dialog\n\n**Directions:**\nPark in the visitor spots in front of Trible Library. From there, take the first right onto the brick path (on your right if you’re facing the library), walk past the Freeman Center, and take the first left. Luter 170 is in the rightmost wing of the Luter Hall building, you’ll see a sign on the door.",
     "source": "meetup",
     "group": "757 Developers",
     "featuredEvent": false,
-    "createdDate": "2026-09-02T00:26:15.751Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "createdDate": "2026-12-17T00:12:49.646Z",
+    "updatedDate": "2026-12-17T00:12:49.646Z"
   },
   {
     "title": "AICHR | Weekly Volunteer Huddle (Online)",
@@ -78,7 +67,18 @@
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-12-09T00:15:34.072Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
+  },
+  {
+    "title": "Late Night Builders",
+    "link": "https://www.meetup.com/757dev/events/317853488/",
+    "date": "2027-01-08T02:00:00.000Z",
+    "description": "Can't sleep? Up late tinkering on a project? Or can't make the usual meetups till the kids are in bed?\n\nLate Night Builders is a monthly hangout for builders, tinkerers, and the generally curious. Developers, designers, AI enthusiasts, entrepreneurs, hobbyists — if you make things or want to start, you'll fit in.\n\nBring something you're working on, pick someone's brain, or just show up for cheap wings and good conversation. No agenda, no presentations, no networking cringe.\n\nAnyone is welcome at any experience level. Bring your laptop, bring a friend, or just bring yourself.",
+    "source": "meetup",
+    "group": "757 Developers",
+    "featuredEvent": false,
+    "createdDate": "2026-12-17T00:12:50.561Z",
+    "updatedDate": "2026-12-17T00:12:50.561Z"
   },
   {
     "title": "AI From the Inside Out, Talk 3: Attention and the Stack (Online)",
@@ -89,7 +89,7 @@
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-12-02T12:12:03.876Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z",
+    "updatedDate": "2026-12-17T00:13:22.008Z",
     "previousVersion": {
       "title": "AI From the Ground Up, Talk 3: The Apps (Online)",
       "date": "2027-01-12T19:00:00.000Z"
@@ -104,7 +104,7 @@
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-12-15T18:08:26.052Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   },
   {
     "title": "WSDG January Technical Presentation",
@@ -115,7 +115,7 @@
     "group": "The Williamsburg Software Developers Group",
     "featuredEvent": false,
     "createdDate": "2026-12-14T00:19:50.785Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -126,7 +126,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-09-04T06:16:03.291Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   },
   {
     "title": "AICHR | Weekly Volunteer Huddle (Online)",
@@ -137,7 +137,7 @@
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-12-15T18:08:27.090Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -148,7 +148,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-05-05T00:37:15.517Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   },
   {
     "title": "AICHR | Weekly Volunteer Huddle (Online)",
@@ -159,7 +159,7 @@
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-12-15T18:08:28.055Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -170,7 +170,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-10-02T06:17:07.225Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   },
   {
     "title": "AICHR | Weekly Volunteer Huddle (Online)",
@@ -181,7 +181,7 @@
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-12-15T18:08:29.084Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   },
   {
     "title": "AICHR | Weekly Volunteer Huddle (Online)",
@@ -192,7 +192,7 @@
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-12-15T18:08:30.055Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -203,7 +203,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-10-14T00:23:27.430Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   },
   {
     "title": "AICHR | Weekly Volunteer Huddle (Online)",
@@ -214,7 +214,7 @@
     "group": "AI Collective Hampton Roads",
     "featuredEvent": false,
     "createdDate": "2026-12-16T00:17:25.630Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -225,7 +225,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-05-05T00:37:15.725Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -236,7 +236,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-10-23T06:16:07.986Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -247,7 +247,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-11-11T06:10:07.721Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -258,7 +258,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-05-22T00:44:38.926Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -269,7 +269,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-11-25T06:10:29.042Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   },
   {
     "title": "Peninsula Builders Study Group",
@@ -280,7 +280,7 @@
     "group": "757 Developers",
     "featuredEvent": false,
     "createdDate": "2026-12-05T06:09:42.401Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -291,7 +291,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-06-19T00:57:09.734Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   },
   {
     "title": "Hampton Roads DevFest 2027",
@@ -326,7 +326,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-07-17T00:33:17.915Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -337,7 +337,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-08-21T06:10:41.746Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -348,7 +348,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-09-18T06:16:50.162Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -359,7 +359,7 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-10-16T06:16:36.260Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   },
   {
     "title": "Bitcoin meetup Open Discussion",
@@ -370,6 +370,6 @@
     "group": "Virginia Beach Bitcoin",
     "featuredEvent": false,
     "createdDate": "2026-11-20T06:10:31.705Z",
-    "updatedDate": "2026-12-16T18:07:04.779Z"
+    "updatedDate": "2026-12-17T00:13:22.008Z"
   }
 ]
