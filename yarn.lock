@@ -1656,9 +1656,9 @@ magicast@^0.5.5:
     source-map-js "^1.2.1"
 
 marked@^18.0.0:
-  version "18.4.0"
-  resolved "https://registry.yarnpkg.com/marked/-/marked-18.4.0.tgz#047aea549843281a505590b22c2bb5c8ffdda43b"
-  integrity sha512-evbvoaiBPFO2lk2kSkIbrwjPMuX/HjKyefPdZbtwccsJWY91xlLF/SzB5hRsAOwStztmKC09i+IGsUcTYMt//A==
+  version "18.4.2"
+  resolved "https://registry.yarnpkg.com/marked/-/marked-18.4.2.tgz#ba1522a70188a1dd59123e43b336da492ffbc64b"
+  integrity sha512-EHujIgGWudiac7qfNcbxZNaxyQej0dGsZhcxGzbnO4HeqaAntrvOnVE5RGrDRMMLjnmooblSINei/xD05Ma0wQ==
 
 mdast-util-to-hast@^13.0.0:
   version "13.2.2"
