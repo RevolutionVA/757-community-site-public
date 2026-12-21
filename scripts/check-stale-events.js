@@ -8,6 +8,7 @@ import fs from 'fs';
 import path from 'path';
 import https from 'https';
 import { fileURLToPath } from 'url';
+import { pageShowsCanceled } from './lib/canceled-meetup-events.js';
 
 // Get the directory name using ES modules approach
 const __filename = fileURLToPath(import.meta.url);
@@ -72,9 +73,11 @@ function makeRequest(url, options = {}, data = null) {
 }
 
 /**
- * Asks the source whether an event has actually been deleted.
+ * Asks the source whether an event has actually been deleted or canceled.
  *
- * Only a hard 404/410 counts as deleted. Anything else — a timeout, a network error,
+ * Uses GET so the page body can be read: a canceled Meetup event still returns
+ * 200, but its page says "status":"CANCELLED" / schema.org/EventCancelled.
+ * Otherwise only a hard 404/410 counts as deleted. Anything else — a timeout, a network error,
  * an unexpected status — resolves to "not deleted" so that a flaky check misses an
  * issue rather than reporting a live event as cancelled.
  *
@@ -101,23 +104,28 @@ function checkEventAtSource(url) {
       const req = https.request(
         url,
         {
-          method: 'HEAD',
+          method: 'GET',
           headers: { 'User-Agent': '757-community-site' },
           timeout: 10000,
         },
         (res) => {
           const status = res.statusCode;
-          // The status line is all we need, and it's already here — resolve on it
-          // immediately. A HEAD response has no body, but drain it anyway and swallow
-          // any stream error: 'error' is always async, so it can never change the value
-          // resolved below. This listener exists purely so a mid-response socket failure
-          // can't throw as an unhandled 'error' event.
+          let body = '';
+          res.setEncoding('utf8');
+          // Swallow stream errors: 'error' is always async, so it can never change
+          // the value resolved below. This listener exists purely so a socket
+          // failure can't throw as an unhandled 'error' event.
           res.on('error', () => {});
-          res.resume();
-          finish({
-            deleted: DELETED_STATUS_CODES.has(status),
-            status,
-            reason: `HTTP ${status}`,
+          res.on('data', (chunk) => {
+            body += chunk;
+          });
+          res.on('end', () => {
+            const canceled = status === 200 && pageShowsCanceled(body, url);
+            finish({
+              deleted: DELETED_STATUS_CODES.has(status) || canceled,
+              status,
+              reason: canceled ? `HTTP ${status}, page says canceled` : `HTTP ${status}`,
+            });
           });
         }
       );
