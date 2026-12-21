@@ -9,6 +9,7 @@ import path from "path";
 import https from "https";
 import { fileURLToPath } from "url";
 import Parser from "rss-parser";
+import { dropCanceledMeetupEvents } from "./lib/canceled-meetup-events.js";
 
 // Get the directory name using ES modules approach
 const __filename = fileURLToPath(import.meta.url);
@@ -30,6 +31,10 @@ const MEETUPS_PATH = path.join(
 	"data",
 	"meetups-combined.json",
 );
+
+// Meetup event links to always drop, even if Meetup still lists them.
+// Use this only when the automatic cancellation check can't see a cancellation.
+const BLOCKED_MEETUP_LINKS = [];
 
 // Flag to use mock data if no real events are found
 const USE_MOCK_DATA_IF_EMPTY = false;
@@ -1391,10 +1396,14 @@ async function updateCalendarEvents() {
 			LOG_LEVELS.INFO,
 		);
 
-		// Skip the canceled November 24 occurrence even if Meetup still returns it.
-		const canceledMeetup = /^https?:\/\/(?:www\.)?meetup\.com\/757dev\/events\/317290966\/?(?:[?#].*)?$/i;
-		const sortedEvents = uniqueEvents
-			.filter((event) => !canceledMeetup.test(event.link))
+		// Meetup RSS keeps listing canceled events, so check each upcoming Meetup
+		// event page and drop the ones Meetup marks as canceled.
+		const { events: activeEvents } = await dropCanceledMeetupEvents(uniqueEvents, {
+			now,
+			blocklist: BLOCKED_MEETUP_LINKS,
+			log: (message) => log(message, LOG_LEVELS.INFO),
+		});
+		const sortedEvents = activeEvents
 			.filter((event) => new Date(event.date) >= now)
 			.sort((a, b) => new Date(a.date) - new Date(b.date));
 
